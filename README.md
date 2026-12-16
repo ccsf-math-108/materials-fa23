@@ -26,3 +26,12 @@ Fall 2023 student course materials for [MATH 108 Foundations of Data Science](ht
 |15|December 4 - December 10|Classification, Classifiers, Updating Predictions|[17.0 - 18.2](https://inferentialthinking.com/chapters/17/Classification.html)|Project 3: Checkpoint|Homework 13: Classification| | |
 |16|December 11 - December 17|Conclusion, Course Review| | | | | |
 |17|December 18 - December 19| | | | | |Final|
+
+## License
+
+[![CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+The MATH 108 course materials from City College of San Francisco are licensed under a
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+These materials are derived from [Data 8: Foundations of Data Science](https://www.data8.org/) at UC Berkeley.
